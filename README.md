@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/vincular-13-24-24-13). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Wilf-equivalence of the vincular patterns 13-24 and 24-13
 
 **Theorem.** For every n ≥ 0, the number of permutations of {1, …, n} avoiding the vincular
